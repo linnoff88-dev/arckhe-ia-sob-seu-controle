@@ -42,8 +42,8 @@ Relatório fictício: janeiro, receita R$ 120 mil e despesa R$ 90 mil; fevereiro
 
 ## Relaçêo com outros projetos ARCKHÉ
 
-- [IA privada em 3 níveis](https://linnoff88-dev.github.io/ implantaçêo, hardware e acesso remoto.
-- [IA sem censura defensiva](https://linnoff88-dev.github.io/ modelos com menos recusas em tarefas defensivas e laboratório.
+- [IA privada em 3 níveis](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/ implantaçêo, hardware e acesso remoto.
+- [IA sem censura defensiva](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/ modelos com menos recusas em tarefas defensivas e laboratório.
 - Este projeto: análise e ficha de decisões antes de usar dados reais; nêo duplica os instaladores anteriores.
 
 ## Documentaçêo primária consultada
