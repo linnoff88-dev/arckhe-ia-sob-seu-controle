@@ -1,6 +1,6 @@
 # IA bajo tu control
 
-[![Tu IA bajo control](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/
+[![Tu IA bajo control](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/guia/)](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -29,10 +29,10 @@ El ejemplo empieza incompleto y devuelve `invalida` (código 2). Abre `kit/exemp
 
 ## El proceso, de principio a fin
 
-1. Lee el [análisis](../../docs/ANALISE.md) y elige lo que necesitas.
-2. Completa la [ficha](../../kit/exemplos/ficha.json) con la configuración que pretendes usar.
-3. Ejecuta la tarea con el [informe ficticio](../../kit/exemplos/relatorio-ficticio.md) en la aplicación de IA que hayas elegido.
-4. Entrega los datos y el resultado al [revisor](../../kit/prompts/revisor.md) y compáralos con la referencia.
+1. Lee el [análisis](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/docs/ANALISE.md) y elige lo que necesitas.
+2. Completa la [ficha](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/kit/exemplos/ficha.json) con la configuración que pretendes usar.
+3. Ejecuta la tarea con el [informe ficticio](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/kit/exemplos/relatorio-ficticio.md) en la aplicación de IA que hayas elegido.
+4. Entrega los datos y el resultado al [revisor](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/kit/prompts/revisor.md) y compáralos con la referencia.
 5. Si necesitas trabajar sin conexión, haz la prueba con la red desconectada después de descargar el modelo.
 6. Registra las evidencias y ejecuta el verificador.
 

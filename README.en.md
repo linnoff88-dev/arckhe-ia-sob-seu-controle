@@ -1,6 +1,6 @@
 # AI under your control
 
-[![Your AI under your control](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/
+[![Your AI under your control](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/guia/)](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -29,10 +29,10 @@ The example starts incomplete and returns `invalida` (code 2). Open `kit/exemplo
 
 ## The process from start to finish
 
-1. Read the [analysis](../../docs/ANALISE.md) and choose what you need.
-2. Fill in the [form](../../kit/exemplos/ficha.json) with the configuration you plan to use.
-3. Run the task with the [fictional report](../../kit/exemplos/relatorio-ficticio.md) in your chosen AI app.
-4. Give the data and result to the [reviewer](../../kit/prompts/revisor.md), then check against the reference.
+1. Read the [analysis](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/docs/ANALISE.md) and choose what you need.
+2. Fill in the [form](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/kit/exemplos/ficha.json) with the configuration you plan to use.
+3. Run the task with the [fictional report](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/kit/exemplos/relatorio-ficticio.md) in your chosen AI app.
+4. Give the data and result to the [reviewer](https://linnoff88-dev.github.io/arckhe-ia-sob-seu-controle/kit/prompts/revisor.md), then check against the reference.
 5. If you need offline use, test with the network disconnected after downloading the model.
 6. Record the evidence and run the checker.
 
